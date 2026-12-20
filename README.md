@@ -131,6 +131,7 @@ AI coding agents are powerful because they can read files, run commands, install
 |--------|-------------|-------|
 | [agent-sandbox.nix](https://github.com/archie-judd/agent-sandbox.nix) | Nix wrappers for constrained execution | ⭐ |
 | [cco](https://github.com/nikvdp/cco) | Thin launcher with sandbox backends | ⭐ |
+| [FinShield (FinSAFE)](https://github.com/finogeeks/finsafe) | Configured agent process isolation through Windows AppContainer, macOS Seatbelt and Linux bubblewrap; proprietary runtime | - |
 | [nixcage](https://github.com/hamidr/nixcage) | Nix environment sandboxing | ⭐ |
 | [Pent](https://github.com/valentinradu/pent) | Native OS process sandbox | ⭐ |
 | [Sandbox Runtime](https://github.com/anthropic-experimental/sandbox-runtime) | OS-level filesystem/network restrictions | ⭐ |
